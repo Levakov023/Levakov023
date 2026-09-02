@@ -14,5 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Levakov023)](https://github.com/stats-organization/github-stats-extended)
-
+  ![Levakov023's GitHub Stats](https://github-stats-extended.vercel.app/api?username=Levakov023&show_icons=true&theme=default)                                                 
+  ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Levakov023&layout=compact&theme=default)
