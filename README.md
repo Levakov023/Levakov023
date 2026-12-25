@@ -28,20 +28,3 @@ focused on ML performance optimization, C++, CUDA and infrastructure SWE.
     <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Levakov023&layout=compact&theme=default&hide_border=true&bg_color=00000000" alt="Top Languages" />
   </picture>
 </p>
-
-#### Competitive Programming & Problem Solving
-
-<p align="left">
-  <a href="https://leetcode.com/u/levakov023/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Levakov023?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
-      <img height="190" src="https://leetcard.jacoblin.cool/levakov023?theme=light&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
-    </picture>
-  </a>
-  <a href="https://codeforces.com/profile/Pandoooo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://codeforces-readme-stats.vercel.app/api/card?username=Pandoooo&theme=github_dark&disable_animations=true" />
-      <img height="190" src="https://codeforces-readme-stats.vercel.app/api/card?username=Pandoooo&theme=default&disable_animations=true" alt="Codeforces Stats" />
-    </picture>
-  </a>
-</p>
